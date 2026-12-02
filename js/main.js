@@ -1,0 +1,2 @@
+// Мобильное меню и FAQ-аккордеон
+document.getElementById('menu').onclick=()=>document.getElementById('links').classList.toggle('show');document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('show'));document.querySelectorAll('.question').forEach(b=>b.onclick=()=>{let x=b.parentElement;x.classList.toggle('open');b.querySelector('span').textContent=x.classList.contains('open')?'−':'＋'});
